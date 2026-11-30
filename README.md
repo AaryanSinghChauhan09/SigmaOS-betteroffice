@@ -37,3 +37,10 @@ Related SigmaOS **Office** repositories:
 - [SigmaOS-libreoffice](../SigmaOS-libreoffice/README.md) — SigmaOS LibreOffice integration
 - [SigmaOS-onlyoffice](../SigmaOS-onlyoffice/README.md) — SigmaOS OnlyOffice integration
 - [SigmaOS-craft](../SigmaOS-craft/README.md) — SigmaOS Craft creative & productivity suite
+
+## Commands
+
+`sigmaos-betteroffice` — Office document model.
+
+- `new/show/validate/list`
+- State persists under `$XDG_STATE_HOME/sigmaos/` or `$XDG_CONFIG_HOME/sigmaos/`.
