@@ -1,6 +1,6 @@
 ---
 name: sigmaos-betteroffice-maintenance
-description: Maintain SigmaOS-betteroffice (sigmaos): Maintain SigmaOS-betteroffice implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-betteroffice (sigmaos): Maintain SigmaOS-betteroffice implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-betteroffice Maintenance & Parity Skill
