@@ -1,5 +1,6 @@
 [component]
 name = "betteroffice"
+description = "CLI for sigmaos-betteroffice"
 id = "sigmaos-betteroffice"
 kind = "component"
 license = "GPL-3.0-or-later"
