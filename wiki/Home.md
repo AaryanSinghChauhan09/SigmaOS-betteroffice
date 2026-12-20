@@ -1,6 +1,6 @@
 # SigmaOS-betteroffice
 
-SigmaOS -betteroffice component.
+CLI for sigmaos-betteroffice.
 
 ## Overview
 
