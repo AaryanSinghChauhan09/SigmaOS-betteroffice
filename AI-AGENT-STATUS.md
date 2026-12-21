@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-betteroffice
 - **Description:** CLI for sigmaos-betteroffice
-- **Implementation:** Rust crate — 2 source file(s), ~426 LOC
+- **Implementation:** Rust — 3 source file(s), ~442 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs: fix broken See-Also links to nonexistent repos (2026-12-21)
