@@ -34,7 +34,7 @@ Related SigmaOS **Office** repositories:
 
 - [SigmaOS-genoffice](https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice) — SigmaOS GenOffice document suite
 - [SigmaOS-iloveapi](https://github.com/AaryanSinghChauhan09/SigmaOS-iloveapi) — SigmaOS iLoveAPI / PDF & media utilities
-- [SigmaOS-libreoffice](https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice) — SigmaOS LibreOffice integration
+- [SigmaOS-libreoffice](https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice) — SigmaOS LibreOffice integration
 - [SigmaOS-onlyoffice](https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice) — SigmaOS OnlyOffice integration
 - [SigmaOS-craft](https://github.com/AaryanSinghChauhan09/SigmaOS-craft) — SigmaOS Craft creative & productivity suite
 
