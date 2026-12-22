@@ -1,11 +1,9 @@
 # SigmaOS-betteroffice
 
-SigmaOS component: **betteroffice**.
+Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format
 
-## Overview
-
-Part of the SigmaOS modular component ecosystem. Built with Rust, following SOLID
-principles, modularity, fail-fast error handling, and secure defaults.
+SigmaOS component built with Rust, following SOLID principles, modularity,
+fail-fast error handling, and secure defaults.
 
 ## Structure
 
@@ -32,11 +30,11 @@ Wiki documentation is available in the SigmaOS Wiki Staging repository:
 
 Related SigmaOS **Office** repositories:
 
-- [SigmaOS-genoffice](https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice) — SigmaOS GenOffice document suite
-- [SigmaOS-iloveapi](https://github.com/AaryanSinghChauhan09/SigmaOS-iloveapi) — SigmaOS iLoveAPI / PDF & media utilities
-- [SigmaOS-betteroffice](https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice) — SigmaOS LibreOffice integration
-- [SigmaOS-onlyoffice](https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice) — SigmaOS OnlyOffice integration
-- [SigmaOS-craft](https://github.com/AaryanSinghChauhan09/SigmaOS-craft) — SigmaOS Craft creative & productivity suite
+- [SigmaOS-genoffice](https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice) — SigmaOS office-document suite meta-component — docs, HTML, Markdown, PDF, sheets, slides
+- [SigmaOS-iloveapi](https://github.com/AaryanSinghChauhan09/SigmaOS-iloveapi) — iLoveAPI client library
+- [SigmaOS-betteroffice](https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice) — Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format
+- [SigmaOS-onlyoffice](https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice) — SigmaOS integration for ONLYOFFICE editors: package management, config deployment, and CLI helpers.
+- [SigmaOS-craft](https://github.com/AaryanSinghChauhan09/SigmaOS-craft) — Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persistence
 
 ## Commands
 

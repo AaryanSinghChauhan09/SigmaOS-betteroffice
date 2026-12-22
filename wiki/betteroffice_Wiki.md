@@ -1,10 +1,10 @@
 # SigmaOS-betteroffice Component Wiki
 
-CLI for sigmaos-betteroffice
+Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format
 
 ## Overview
 
-SigmaOS-betteroffice is a SigmaOS component. **Kind:** component · **Category:** sigmaos
+Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format . **Kind:** component · **Category:** sigmaos
 
 **Provides:** `sigmaos-betteroffice`
 

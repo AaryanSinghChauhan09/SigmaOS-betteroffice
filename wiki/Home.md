@@ -1,10 +1,10 @@
 # SigmaOS-betteroffice
 
-CLI for sigmaos-betteroffice.
+Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format.
 
 ## Overview
 
-`SigmaOS-betteroffice` — CLI for sigmaos-betteroffice. It follows the fleet-wide
+`SigmaOS-betteroffice` — Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-betteroffice
-- **Description:** CLI for sigmaos-betteroffice
+- **Description:** Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format
 - **Implementation:** Rust — 3 source file(s), ~442 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: fix See Also links to match link targets and add descriptions (2026-12-22)
-- **Working tree:** 3 uncommitted change(s)
+- **Last commit:** docs: sync component contract provides and agent status (2026-12-22)
+- **Working tree:** 6 uncommitted change(s)
 
 ## Connection status
 

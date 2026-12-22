@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** CLI for sigmaos-betteroffice
+- **Description:** Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `betteroffice` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

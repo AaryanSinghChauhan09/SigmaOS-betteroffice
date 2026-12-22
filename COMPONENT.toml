@@ -1,6 +1,6 @@
 [component]
 name = "betteroffice"
-description = "CLI for sigmaos-betteroffice"
+description = "Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format"
 id = "sigmaos-betteroffice"
 kind = "component"
 license = "GPL-3.0-or-later"
