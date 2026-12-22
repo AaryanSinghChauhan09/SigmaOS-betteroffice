@@ -6,7 +6,7 @@ CLI for sigmaos-betteroffice
 
 SigmaOS-betteroffice is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-betteroffice`
 
 **Depends on:** (none)
 
