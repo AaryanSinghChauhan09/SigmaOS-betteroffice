@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** BetterOffice office suite compatibility layer for SigmaOS with document, spreadsheet, and presentation management
+- **Description:** CLI for sigmaos-betteroffice
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `betteroffice` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
