@@ -1,5 +1,5 @@
 [component]
-name = "betteroffice"
+name = "SigmaOS-betteroffice"
 description = "Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format"
 id = "sigmaos-betteroffice"
 kind = "component"
