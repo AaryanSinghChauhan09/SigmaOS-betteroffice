@@ -236,6 +236,74 @@ pub fn default_docs_dir() -> Option<PathBuf> {
         .map(|p| p.data_dir().join("documents"))
 }
 
+/// Embedded zero-CDN offline-first PWA index.html.
+pub const PWA_INDEX_HTML: &str = include_str!("../assets/index.html");
+/// Embedded PWA web manifest.
+pub const PWA_MANIFEST_JSON: &str = include_str!("../assets/manifest.webmanifest");
+/// Embedded cache-first service worker.
+pub const PWA_SW_JS: &str = include_str!("../assets/sw.js");
+
+/// Export the zero-CDN offline-first BetterOffice PWA bundle into `out_dir`.
+pub fn export_pwa(out_dir: &Path) -> Result<Vec<PathBuf>, OfficeError> {
+    if out_dir
+        .components()
+        .any(|c| matches!(c, std::path::Component::ParentDir))
+    {
+        return Err(OfficeError::Invalid(format!(
+            "parent traversal '..' rejected in '{}'",
+            out_dir.display()
+        )));
+    }
+    std::fs::create_dir_all(out_dir)?;
+    let files = [
+        ("index.html", PWA_INDEX_HTML),
+        ("manifest.webmanifest", PWA_MANIFEST_JSON),
+        ("sw.js", PWA_SW_JS),
+    ];
+    let mut written = Vec::with_capacity(files.len());
+    for (name, content) in files {
+        let dest = out_dir.join(name);
+        std::fs::write(&dest, content)?;
+        written.push(dest);
+    }
+    Ok(written)
+}
+
+/// Serve the offline-first BetterOffice PWA over HTTP on `127.0.0.1:<port>`.
+pub fn serve_pwa(port: u16) -> Result<(), OfficeError> {
+    use std::io::{Read, Write};
+    use std::net::TcpListener;
+
+    let listener = TcpListener::bind(("127.0.0.1", port))?;
+    println!("SigmaOS BetterOffice PWA listening at http://127.0.0.1:{port}/");
+    for stream in listener.incoming() {
+        let Ok(mut s) = stream else { continue };
+        let mut buf = [0u8; 2048];
+        let n = s.read(&mut buf).unwrap_or(0);
+        let req = String::from_utf8_lossy(&buf[..n]);
+        let path = req
+            .lines()
+            .next()
+            .and_then(|l| l.split_whitespace().nth(1))
+            .unwrap_or("/");
+        let (ctype, body) = match path {
+            "/manifest.webmanifest" => (
+                "application/manifest+json; charset=utf-8",
+                PWA_MANIFEST_JSON,
+            ),
+            "/sw.js" => ("application/javascript; charset=utf-8", PWA_SW_JS),
+            _ => ("text/html; charset=utf-8", PWA_INDEX_HTML),
+        };
+        let resp = format!(
+            "HTTP/1.1 200 OK\r\nContent-Type: {ctype}\r\nContent-Length: {}\r\nCache-Control: no-store\r\nConnection: close\r\n\r\n{}",
+            body.len(),
+            body
+        );
+        let _ = s.write_all(resp.as_bytes());
+    }
+    Ok(())
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

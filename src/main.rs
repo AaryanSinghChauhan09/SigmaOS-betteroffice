@@ -1,11 +1,15 @@
 //! CLI for sigmaos-betteroffice.
 
 use clap::{Parser, Subcommand};
-use sigmaos_betteroffice::{default_docs_dir, DocKind, Document};
+use sigmaos_betteroffice::{default_docs_dir, export_pwa, serve_pwa, DocKind, Document};
 use std::path::PathBuf;
 
 #[derive(Parser)]
-#[command(name = "sigmaos-betteroffice", about = "SigmaOS office document tool")]
+#[command(
+    name = "sigmaos-betteroffice",
+    version,
+    about = "SigmaOS offline-first office document suite (Docs, Sheets, Slides, Diagrams)"
+)]
 struct Cli {
     #[command(subcommand)]
     command: Commands,
@@ -23,13 +27,29 @@ enum Commands {
         dir: Option<PathBuf>,
     },
     /// Show document info / preview.
-    Show { file: PathBuf },
+    Show {
+        file: PathBuf,
+        #[arg(long)]
+        json: bool,
+    },
     /// Validate a document file.
     Validate { file: PathBuf },
     /// List documents in a directory.
     List {
         #[arg(long)]
         dir: Option<PathBuf>,
+    },
+    /// Export the zero-CDN offline-first BetterOffice PWA bundle.
+    ExportPwa {
+        #[arg(long)]
+        out: PathBuf,
+        #[arg(long)]
+        json: bool,
+    },
+    /// Serve the BetterOffice PWA locally on 127.0.0.1.
+    Serve {
+        #[arg(long, default_value_t = 8421)]
+        port: u16,
     },
 }
 
@@ -55,10 +75,14 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             doc.save(&path)?;
             println!("created: {}", path.display());
         }
-        Commands::Show { file } => {
+        Commands::Show { file, json } => {
             let doc = Document::load(&file)?;
-            println!("# {} ({:?})", doc.name, doc.kind);
-            println!("{}", doc.render_text());
+            if json {
+                println!("{}", serde_json::to_string_pretty(&doc)?);
+            } else {
+                println!("# {} ({:?})", doc.name, doc.kind);
+                println!("{}", doc.render_text());
+            }
         }
         Commands::Validate { file } => {
             Document::load(&file)?;
@@ -76,6 +100,23 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     }
                 }
             }
+        }
+        Commands::ExportPwa { out, json } => {
+            let files = export_pwa(&out)?;
+            if json {
+                println!(
+                    "{{\"exported\":{},\"out\":\"{}\"}}",
+                    files.len(),
+                    out.display()
+                );
+            } else {
+                for f in files {
+                    println!("exported: {}", f.display());
+                }
+            }
+        }
+        Commands::Serve { port } => {
+            serve_pwa(port)?;
         }
     }
     Ok(())
