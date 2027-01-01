@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON form
- Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON form
+ SigmaOS component: Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON form
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
