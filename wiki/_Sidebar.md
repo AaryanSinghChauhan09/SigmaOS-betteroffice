@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [betteroffice_Wiki](betteroffice_Wiki.md) — SigmaOS-betteroffice Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-betteroffice — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-betteroffice — Regression Matrix
 - [SIGMAOS-BETTEROFFICE_Wiki](SIGMAOS-BETTEROFFICE_Wiki.md) — SigmaOS-SigmaOS-betteroffice Component Wiki
 
