@@ -45,7 +45,14 @@ Use this skill whenever modifying `SigmaOS-betteroffice` code, tests, manifests,
 ### 3.2 Component-Specific Rules
 
 ### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
+- **Offline-First Zero-CDN:** Bundle all assets locally; zero external CDN fonts, scripts, telemetry, or network calls at runtime.
+- **CSP & Sandbox Isolation:** Enforce strict Content-Security-Policy and site-isolation profiles for local PWA wrappers.
+- **Deterministic Export:** Support reproducible local bundle export and `serve` verification.
+
+### SigmaOS & Debian Engineering Principles
+- **Architecture & Design:** SOLID (SRP, OCP, LSP, ISP, DIP), GRASP, Separation of Mechanism & Policy, Law of Demeter, CQS/CQRS, Composition over Inheritance, Gall's Law, Power of Ten, Deutsch Limit, and Rule of Three.
+- **Code Quality & Safety:** `#![forbid(unsafe_code)]`, `#![deny(clippy::all)]`, DRY/KISS/YAGNI, Boy Scout Rule, Zero-Copy where practical, Fail-Fast errors, Secure Defaults, and SigmaOS-only identity (`GPL-3.0-or-later`).
+- **Testing & CI/CD:** Deterministic unit + `tests/` CLI integration tests following Arrange-Act-Assert (AAA) and FIRST, including failure-path tests.
 
 
 ### 3.3 Build & Test Commands
