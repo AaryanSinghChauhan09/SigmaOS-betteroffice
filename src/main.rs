@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! CLI for sigmaos-betteroffice.
 
 use clap::{Parser, Subcommand};
